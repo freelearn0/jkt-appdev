@@ -1,0 +1,7 @@
+# Jakarta 应用开发
+
+> 原文：[`zh.annas-archive.org/md5/91d76a553c63bb89a411c1a5d5da268f`](https://zh.annas-archive.org/md5/91d76a553c63bb89a411c1a5d5da268f)
+> 
+> 译者：[飞龙](https://github.com/wizardforcel)
+> 
+> 协议：[CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/)
